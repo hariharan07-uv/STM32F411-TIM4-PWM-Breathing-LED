@@ -151,7 +151,7 @@ This project helped me understand how STM32 hardware timers generate PWM signals
 
 ---
 
-<img width="486" height="404" alt="image" src="https://github.com/user-attachments/assets/8dcf2aef-d1cb-4749-b6da-0b7ec3c46c68" />
+##<img width="486" height="404" alt="image" src="https://github.com/user-attachments/assets/8dcf2aef-d1cb-4749-b6da-0b7ec3c46c68" />
 
 
 
