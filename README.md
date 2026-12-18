@@ -45,51 +45,51 @@ The project uses **TIM4 Channel 1 (CH1)** to generate a 1 kHz PWM signal on GPIO
 8. Continuously update CCR1 to change the PWM duty cycle.
 9. Increase and decrease the duty cycle to create a breathing LED effect.
 
-## PWM Configuration
+PWM Configuration
 
 Assuming the TIM4 input clock is 16 MHz:
 
-**Prescaler (PSC):**
+Prescaler (PSC):
 
-\[
+[
 PSC = 16-1 = 15
-\]
+]
 
 Timer counter frequency:
 
-\[
+[
 f_{counter}=\frac{16,000,000}{15+1}
-\]
+]
 
-\[
+[
 f_{counter}=1,000,000\ Hz
-\]
+]
 
 Each timer tick represents 1 microsecond.
 
-**Auto-Reload Register (ARR):**
+Auto-Reload Register (ARR):
 
-\[
+[
 ARR=1000-1=999
-\]
+]
 
 PWM frequency:
 
-\[
+[
 f_{PWM}=\frac{1,000,000}{999+1}
-\]
+]
 
-\[
+[
 \boxed{f_{PWM}=1\ kHz}
-\]
+]
 
-## Duty Cycle Calculation
+Duty Cycle Calculation
 
 The PWM duty cycle is controlled through the TIM4 Capture/Compare Register 1 (CCR1).
 
-\[
+[
 Duty\ Cycle=\frac{CCR1}{ARR+1}\times100
-\]
+]
 
 Examples:
 
